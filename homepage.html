@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lumina Candle - Lilin aromaterapi 100% soy wax buatan tangan dengan aroma alami yang menenangkan." />
+  <title>Lumina Candle | Lilin Aromaterapi Alami & Handcrafted</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigasi -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Lumina<span>Candle</span></a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#keunggulan" class="nav-link">Keunggulan</a>
+        <a href="#koleksi" class="nav-link">Koleksi</a>
+        <a href="#testimoni" class="nav-link">Testimoni</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+        <a href="landing.html" class="btn btn-primary btn-sm nav-cta">Promo Gift Set</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="badge">100% Natural Soy Wax • Hand-Poured</span>
+          <h1>Hadirkan Ketenangan di Setiap Sudut Ruangan Anda</h1>
+          <p class="hero-subtitle">
+            Lilin aromaterapi buatan tangan dengan perpaduan minyak esensial murni dan sumbu ramah lingkungan. Membakar lebih bersih, wangi lebih tahan lama.
+          </p>
+          <div class="hero-actions">
+            <a href="#koleksi" class="btn btn-primary">Jelajahi Koleksi</a>
+            <a href="landing.html" class="btn btn-outline">Lihat Paket Promo</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>45+ Jam</strong>
+              <span>Durasi Bakar</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Soy Wax Alami</span>
+            </div>
+            <div>
+              <strong>1.200+</strong>
+              <span>Pelanggan Puas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-card">
+            <img src="images/candle-1.jpg" alt="Koleksi Lilin Aromaterapi Lumina Candle" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fitur & Layanan -->
+    <section id="keunggulan" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Mengapa Memilih Kami</span>
+          <h2>Diracik dengan Sepenuh Hati untuk Relaksasi Maksimal</h2>
+          <p>Setiap lilin dituang dalam jumlah kecil guna menjaga konsistensi aroma dan kualitas bahan.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">🌿</div>
+            <h3>Bahan Alami & Aman</h3>
+            <p>Menggunakan 100% lilin kedelai (soy wax) bebas parafin dan toksin, aman untuk pernapasan serta hewan peliharaan.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">✨</div>
+            <h3>Aroma Terapi Tahan Lama</h3>
+            <p>Perpaduan essential oil pilihan yang menyebar lembut ke seluruh ruangan bahkan sebelum lilin dinyalakan.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">🎁</div>
+            <h3>Custom Hampers & Souvenir</h3>
+            <p>Melayani pesanan khusus dengan label nama, kartu ucapan personal, dan kemasan eksklusif untuk pernikahan atau kantor.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">🔥</div>
+            <h3>Pembakaran Bersih</h3>
+            <p>Dilengkapi sumbu katun & kayu pilihan yang minim asap hitam sehingga wadah kaca tetap bersih dan estetik.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog Produk Interaktif -->
+    <section id="koleksi" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Koleksi Pilihan</span>
+          <h2>Temukan Aroma Favorit Anda</h2>
+          <p>Pilih varian lilin berdasarkan suasana hati dan kebutuhan ruang Anda.</p>
+        </div>
+
+        <!-- Filter Kategori -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter kategori produk">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="aromaterapi">Aromaterapi</button>
+          <button class="filter-btn" data-filter="dekoratif">Dekoratif</button>
+          <button class="filter-btn" data-filter="gift">Gift Set</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card reveal" data-category="aromaterapi">
+            <div class="product-img-wrap">
+              <img src="images/candle-2.jpg" alt="Lilin Vanilla Sandalwood" loading="lazy" />
+              <span class="product-pill">Terlaris</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Aromaterapi</span>
+              <h3>Vanilla &amp; Sandalwood</h3>
+              <p>Aroma hangat vanila manis berpadu kayu cendana yang menenangkan pikiran.</p>
+              <div class="product-footer">
+                <span class="price">Rp 95.000</span>
+                <a href="#kontak" class="btn-text order-trigger" data-product="Vanilla & Sandalwood">Pesan &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="aromaterapi">
+            <div class="product-img-wrap">
+              <img src="images/candle-3.jpg" alt="Lilin Lavender Chamomile" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Aromaterapi</span>
+              <h3>Lavender Chamomile</h3>
+              <p>Membantu meredakan stres dan menemani waktu istirahat agar tidur lebih nyenyak.</p>
+              <div class="product-footer">
+                <span class="price">Rp 98.000</span>
+                <a href="#kontak" class="btn-text order-trigger" data-product="Lavender Chamomile">Pesan &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="dekoratif">
+            <div class="product-img-wrap">
+              <img src="images/candle-4.jpg" alt="Lilin Pillar Ribbed Ivory" loading="lazy" />
+              <span class="product-pill">Baru</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Dekoratif</span>
+              <h3>Ribbed Pillar Ivory</h3>
+              <p>Lilin pilar bertekstur minimalis yang mempercantik meja tamu dan sudut estetis.</p>
+              <div class="product-footer">
+                <span class="price">Rp 85.000</span>
+                <a href="#kontak" class="btn-text order-trigger" data-product="Ribbed Pillar Ivory">Pesan &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="aromaterapi">
+            <div class="product-img-wrap">
+              <img src="images/candle-5.jpg" alt="Lilin Eucalyptus Mint" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Aromaterapi</span>
+              <h3>Eucalyptus &amp; Mint</h3>
+              <p>Sensasi segar seperti spa alami, ideal untuk ruang kerja dan kamar mandi.</p>
+              <div class="product-footer">
+                <span class="price">Rp 95.000</span>
+                <a href="#kontak" class="btn-text order-trigger" data-product="Eucalyptus & Mint">Pesan &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="dekoratif">
+            <div class="product-img-wrap">
+              <img src="images/candle-6.jpg" alt="Lilin Amber Wood Jar" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Dekoratif</span>
+              <h3>Amber Woods Classic</h3>
+              <p>Perpaduan amber hangat, cedarwood, dan sentuhan rempah untuk suasana sore yang syahdu.</p>
+              <div class="product-footer">
+                <span class="price">Rp 110.000</span>
+                <a href="#kontak" class="btn-text order-trigger" data-product="Amber Woods Classic">Pesan &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="gift">
+            <div class="product-img-wrap">
+              <img src="images/candle-7.jpg" alt="Signature Gift Box 3 in 1" loading="lazy" />
+              <span class="product-pill">Hemat 15%</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Gift Set</span>
+              <h3>Signature Gift Box</h3>
+              <p>Paket lengkap 2 lilin pilihan, korek api kayu panjang, dan kartu ucapan personal.</p>
+              <div class="product-footer">
+                <span class="price">Rp 225.000</span>
+                <a href="landing.html" class="btn-text">Detail Promo &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner CTA menuju Landing Page -->
+    <section class="cta-banner">
+      <div class="container cta-box reveal">
+        <div>
+          <span class="badge badge-light">Penawaran Terbatas</span>
+          <h2>Cari Hampers Spesial atau Souvenir Acara?</h2>
+          <p>Dapatkan diskon hingga 20% dan gratis desain label khusus untuk pemesanan paket hampers &amp; souvenir.</p>
+        </div>
+        <a href="landing.html" class="btn btn-light">Buka Halaman Promo</a>
+      </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section id="testimoni" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Cerita Pelanggan</span>
+          <h2>Apa Kata Mereka tentang Lumina Candle</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <p>"Aroma Vanilla Sandalwood-nya lembut banget dan tidak bikin pusing. Baru dibuka tutupnya saja kamar langsung wangi menenangkan."</p>
+            <div class="author">
+              <strong>Nadia Kusuma</strong>
+              <span>Bandung</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <p>"Pesan 50 box untuk souvenir lamaran, hasilnya rapi banget dan semua tamu suka! Adminnya juga sangat membantu saat pilih aroma."</p>
+            <div class="author">
+              <strong>Raka Pratama</strong>
+              <span>Jakarta Selatan</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <p>"Kemasan aman banget pakai bubble wrap tebal. Cocok sekali buat kado ulang tahun sahabat karena tampilannya mewah dan estetik."</p>
+            <div class="author">
+              <strong>Sinta Dewi</strong>
+              <span>Surabaya</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulir Kontak -->
+    <section id="kontak" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">Hubungi Kami</span>
+          <h2>Punya Pertanyaan atau Ingin Memesan?</h2>
+          <p>Isi formulir di samping untuk konsultasi aroma, pemesanan satuan, maupun kerja sama hampers perusahaan. Tim kami akan membalas maksimal 1x24 jam.</p>
+
+          <ul class="contact-details">
+            <li><strong>Studio:</strong> Jl. Braga No. 45, Bandung, Jawa Barat</li>
+            <li><strong>WhatsApp:</strong> +62 812-3456-7890</li>
+            <li><strong>Email:</strong> halo@luminacandle.id</li>
+            <li><strong>Jam Operasional:</strong> Senin – Sabtu, 09.00 – 17.00 WIB</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form reveal" novalidate>
+          <div class="form-group">
+            <label for="nama">Nama Lengkap *</label>
+            <input type="text" id="nama" name="nama" placeholder="Contoh: Dina Rahmawati" />
+            <small class="error-msg" id="err-nama"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" />
+              <small class="error-msg" id="err-email"></small>
+            </div>
+            <div class="form-group">
+              <label for="telepon">No. WhatsApp *</label>
+              <input type="tel" id="telepon" name="telepon" placeholder="081234567890" />
+              <small class="error-msg" id="err-telepon"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="layanan">Kebutuhan Anda *</label>
+            <select id="layanan" name="layanan">
+              <option value="">-- Pilih Kebutuhan --</option>
+              <option value="Pemesanan Satuan">Pemesanan Satuan</option>
+              <option value="Gift Set / Hampers">Gift Set / Hampers</option>
+              <option value="Custom Souvenir Acara">Custom Souvenir Acara</option>
+              <option value="Konsultasi Aroma">Konsultasi Aroma</option>
+            </select>
+            <small class="error-msg" id="err-layanan"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="pesan">Pesan / Detail Pesanan *</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan varian aroma yang diminati atau jumlah pesanan..."></textarea>
+            <small class="error-msg" id="err-pesan"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Kirim Pesan Sekarang</button>
+          <div id="formSuccess" class="form-success" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-light">Lumina<span>Candle</span></a>
+        <p class="footer-desc">Lilin aromaterapi alami buatan tangan untuk menciptakan ruang yang hangat, tenang, dan penuh makna.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#keunggulan">Keunggulan</a></li>
+          <li><a href="#koleksi">Koleksi</a></li>
+          <li><a href="landing.html">Promo Gift Set</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ikuti Kami</h4>
+        <ul>
+          <li><a href="#" aria-label="Instagram Lumina Candle">Instagram (@luminacandle.id)</a></li>
+          <li><a href="#" aria-label="TikTok Lumina Candle">TikTok (@luminacandle.id)</a></li>
+          <li><a href="#" aria-label="Shopee Lumina Candle">Shopee Official Store</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Lumina Candle. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Kembali ke atas">&uarr;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
